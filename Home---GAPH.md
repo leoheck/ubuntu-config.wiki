@@ -1,11 +1,8 @@
-Welcome to the gaph-host-config wiki!
-
-
-# Configuração das máquinas do GAPH
+### Configuração das máquinas do GAPH
 
 > Estes scripts foram feitos para o Ubuntu 14.04, contudo, é bem provavel que ele funcione para as outras versões. **No GAPH usar obrigatoriamente o Ubuntu 14.04.x** que pode ser baixado [aqui](http://www.ubuntu.com/download/desktop/). Instruções de como criar uma pendrive *bootável* podem ser encontradas [aqui](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-ubuntu)
 
-## Instalação do Ubuntu
+#### Instalação do Ubuntu
 
 Siga as opções padrão de instalação.
 
@@ -23,7 +20,7 @@ Pergunte o **hostname** para algum dos administradores (Amory, Matheus, LHeck)
 
 _Não criptografe o disco!_
 
-## Configuração do GAPH
+#### Configuração do GAPH
 
 Para configurar a máquina como um _host_ do GAPH é preciso executar os seguintes comandos no terminal:
 
