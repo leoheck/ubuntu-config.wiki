@@ -1,5 +1,4 @@
-
-# TODO
+### Ítens por fazer
 - Hide GRUB menu and reduce its time
 - Skell improvements
 - Testar impressora e configurar impressora do andar com tipo/modelo não genéricos
@@ -7,7 +6,7 @@
 - Improve Wiki
 - Validate working CAD
 
-# DONE
+### Tarefas finalizadas
 - Add a nice and simple command line interface
 - Autoupdate host from github
 - LightDM fixed gaph background
