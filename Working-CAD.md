@@ -18,8 +18,10 @@
 - [ ] ets/131
 - [ ] ets/131hf
 - [ ] ext/91
+- [ ] genus/152
 - [ ] ic/5.1.41-151
 - [ ] ic/6.1.6
+- [ ] innovus/152
 - [x] incisive/14.10
 - [ ] iscape/04.23-s010
 - [ ] mmsim/141
