@@ -2,18 +2,33 @@
 
 Estes scripts foram feitos para o Ubuntu 16.04, contudo, é bem provavel que ele funcione para as outras versões. **No GAPH usar obrigatoriamente o Ubuntu 16.04** que pode ser baixado [aqui](http://www.ubuntu.com/download/desktop/). Instruções de como criar uma pendrive *bootável* podem ser encontradas [aqui](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-ubuntu)
 
-Siga as opções padrão de instalação.
+Siga a instalação configurando como mostrado a baixo:
 
-Selecione **Inglês** como idioma.
+Tela de seleção de idioma. Selecione **English**.
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-1.png" width="700px">
 
-Particione os discos (se ouver mais de 1) conforme o esquema:
+Tela de seleção de atualização. Deixem **tudo desmarcado**, será feito posteriormente.
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-2.png" width="700px">
 
-![Partition scheme](https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/partitions.svg)
+Tela de formatação de disco. Escolha *Something Else* para configuração manual.
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-3.png" width="700px">
 
-*Obs.: Se tiverem mais discos, crie um ponto de montagem de 1TB para o /sim*
+Tela de formatação manual. Formate como mostrado a baixo:
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-4.png" width="700px">
 
-Por fim, coloque suas credenciais de usuário. Lembre-se de criar o usuário com um nome diferente do seu usuário de rede. 
+Tela de localização. Clique no **Brasil**.
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-5.png" width="700px">
 
-Pergunte o **HOSTNAME** para algum dos administradores da infra (doutorandos, professores).
+Tela de configuração de teclado.
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-6.png" width="700px">
 
-_Não criptografe o disco!_
+Tela de configuração do user e host. PREENCHA CORRETAMENTE. 
+**Criação de um usuário próprio de quem está instalando. Esse user terá permissões de sudo.**
+**O nome da máquina é muito importate que esteja correto.**
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-6.png" width="700px">
+
+Pronto, é só esperar a instalação terminar.
+Após reiniciar a máquina, execute o script de configuração para máquinas do GAPH:
+```
+sudo sh -c "$(curl -fsSL https://raw.githubusercontent.com/leoheck/gaph-host-config/master/configure.sh)"
+```
