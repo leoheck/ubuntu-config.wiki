@@ -5,26 +5,35 @@ Estes scripts foram feitos para o Ubuntu 16.04, contudo, é bem provavel que ele
 Siga a instalação configurando como mostrado a baixo:
 
 Tela de seleção de idioma. Selecione **English**.
+
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-1.png" width="700px">
 
 Tela de seleção de atualização. Deixem **tudo desmarcado**, será feito posteriormente.
+
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-2.png" width="700px">
 
 Tela de formatação de disco. Escolha *Something Else* para configuração manual.
+
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-3.png" width="700px">
 
 Tela de formatação manual. Formate como mostrado a baixo:
+
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-4.png" width="700px">
 
-Tela de localização. Clique no **Brasil**.
+Tela de localização. Clique no **Brasil** no mapa.
+
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-5.png" width="700px">
 
 Tela de configuração de teclado.
+
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-6.png" width="700px">
 
-Tela de configuração do user e host. PREENCHA CORRETAMENTE. 
-**Criação de um usuário próprio de quem está instalando. Esse user terá permissões de sudo.**
-**O nome da máquina é muito importate que esteja correto.**
+Tela de configuração do primeiro usuário e hostname. **PREENCHA CORRETAMENTE**. 
+- Crie o seu próprio usuário. Esse usuário terá permissões de administrador (sudo).
+- O nome da máquina é muito importate que esteja correto. 
+
+> O nome da máquina tem que iniciar com ``gaphl`` e não pode ser repetido na rede. Em caso de dúvidas fale com um dos administradores.
+
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-6.png" width="700px">
 
 Pronto, é só esperar a instalação terminar.
