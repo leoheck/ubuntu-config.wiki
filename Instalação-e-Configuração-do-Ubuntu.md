@@ -29,12 +29,12 @@ Tela de configuração de teclado.
 <img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-6.png" width="700px">
 
 Tela de configuração do primeiro usuário e hostname. **PREENCHA CORRETAMENTE**. 
-- Crie o seu próprio usuário. Esse usuário terá permissões de administrador (sudo).
+- Crie o --seu próprio usuário--. Esse usuário terá permissões de administrador (sudo).
 - O nome da máquina é muito importate que esteja correto. 
 
-> O nome da máquina tem que iniciar com ``gaphl`` e não pode ser repetido na rede. Em caso de dúvidas fale com um dos administradores.
+> O nome da máquina tem que iniciar com ``gaphl`` (em minúsculas) e não pode ser repetido na rede. Em caso de dúvidas fale com um dos administradores.
 
-<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-6.png" width="700px">
+<img src="https://rawgit.com/leoheck/gaph-os-scripts/master/doc/figs/install/screen-7.png" width="700px">
 
 Pronto, é só esperar a instalação terminar.
 Após reiniciar a máquina, execute o script de configuração para máquinas do GAPH:
